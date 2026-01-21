@@ -1,0 +1,432 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cleese Assignment (For Students)
+% LaTeX Template
+% Version 2.0 (27/5/2018)
+%
+% This template originates from:
+% http://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@LaTeXTemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[11pt]{article}
+
+\input{structure.tex} % Include the file specifying the document structure and custom commands
+
+%----------------------------------------------------------------------------------------
+%	ASSIGNMENT INFORMATION
+%----------------------------------------------------------------------------------------
+
+% Required
+\newcommand{\assignmentQuestionName}{Question} % The word to be used as a prefix to question numbers; example alternatives: Problem, Exercise
+\newcommand{\assignmentClass}{MATH 10} % Course/class
+\newcommand{\assignmentTitle}{1.1 and 1.2 Exercises} % Assignment title or name
+\newcommand{\assignmentAuthorName}{William Hoye} % Student name
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	TITLE PAGE
+%----------------------------------------------------------------------------------------
+
+\maketitle % Print the title page
+
+\thispagestyle{empty} % Suppress headers and footers on the title page
+
+\newpage
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 1
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+
+\questiontext{Let $p$ and $q$ be propositions. \\  $p$: I bought a lottery ticket this week. \\ $q$: I won the million dollar jackpot. \\ Express each of these propositions as an English sentence. (1.1.10)}
+
+\begin{subquestion}{$\neg p$}
+\answer{It is not the case that I bought a lottery ticket this week.}
+\end{subquestion}
+
+\begin{subquestion}{$p \vee q$}
+\answer{I bought a lotter ticket this week or I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$p \rightarrow q$}
+\answer{If I bought a lottery ticket this week, then I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$p \wedge q$}
+\answer{I bought a lottery ticket this week and I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$p \leftrightarrow q$}
+\answer{I bought a lotter ticket this week if and only if I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$\neg p \rightarrow \neg q$}
+\answer{If it is not the case that I bought a lottery ticket this week, then it is not the case that I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$\neg p \wedge \neg q$}
+\answer{It is not the case that I bought a lottery ticket this week and it is not the case that I won the million dollar jackpot.}
+\end{subquestion}
+
+\begin{subquestion}{$\neg p \vee (p \wedge q)$}
+\answer{It is not the case that I bought a lottery ticket this week, or I bought a lottery ticket this week and I won the million dollar jackpot.}
+\end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 2
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+
+\questiontext{Let $p$, $q$, and $r$ be the propositions \\ $p$: You have the flu. \\ $q$: You miss the final examination. \\ $r$: You pass the course. \\ Express each of these propositions as an English sentence. (1.1.14)}
+
+\begin{subquestion}{$p \rightarrow q$}
+\answer{If you have the flu, then you miss the final examination.}
+\end{subquestion}
+
+\begin{subquestion}{$\neg q \leftrightarrow r$}
+\answer{You don't miss the final examination if and only if you pass the course.}
+\end{subquestion}
+
+\begin{subquestion}{$q \rightarrow \neg r$}
+\answer{If you miss the final examination, then you don't pass the course.}
+\end{subquestion}
+
+\begin{subquestion}{$p \vee q \vee r$}
+\answer{You have the flu or you miss the final examination or you pass the course.}
+\end{subquestion}
+
+\begin{subquestion}{$(p \rightarrow \neg r) \vee (q \rightarrow \neg r)$}
+\answer{If you have the flu then you don't pass the course, or if you miss the final examination then you don't pass the course.}
+\end{subquestion}
+
+\begin{subquestion}{$(p \wedge q ) \vee (\neg q \wedge r)$}
+\answer{You have the flu and you miss the final examination or you don't miss the final examination and you pass the course.}
+\end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 3
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+\questiontext{Let $p$, $q$, and $r$ be the propositions \\ $p$: You get an A on the final exam \\ $q$: You do every exercise in this book. \\ $r$: You get an A in this class. \\ Write these propositions using $p$, $q$, and $r$ and logical connectives (including negations). (1.1.16)}
+
+\begin{subquestion}{You get an A in this class, but you do not do every exercise in this book.}
+\answer{$r \wedge q$}
+\end{subquestion}
+
+\begin{subquestion}{You get an A on the final, you do every exercise in this book, and you get an A in this class.}
+\answer{$p \wedge q \wedge r$}
+\end{subquestion}
+
+\begin{subquestion}{To get an A in this class, it is necessary for you to get an A on the final.}
+\answer{$p \rightarrow r$}
+\end{subquestion}
+
+\begin{subquestion}{You get an A on the final, but you don’t do every ex- ercise in this book; nevertheless, you get an A in this class.}
+\answer{$p \wedge \neg q \wedge r$}
+\end{subquestion}
+
+\begin{subquestion}{Getting an A on the final and doing every exercise in this book is sufficient for getting an A in this class.}
+\answer{$(p \wedge q) \rightarrow r$}
+\end{subquestion}
+
+\begin{subquestion}{You will get an A in this class if and only if you either do every exercise in this book or you get an A on the final.}
+\answer{$r \leftrightarrow (q \vee p)$}
+\end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 4
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+    \questiontext{Determine whether each of these conditional statements is true or false. (1.1.20)}
+
+    \begin{subquestion}{If $1+1=3$, then unicorns exist.}
+        \answer{False, $1+1 \neq 3$, so unicorns do not exist.}
+    \end{subquestion}
+
+    \begin{subquestion}{If $1+1=3$, then dogs can fly.}
+        \answer{False, $1+1\neq3$, so dogs can not fly.}
+    \end{subquestion}
+
+    \begin{subquestion}{If $1+1=2$, then dogs can fly.}
+        \answer{True, $1+1=2$, therefore dogs can fly.}
+    \end{subquestion}
+
+    \begin{subquestion}{If $2+2=4$, then $1+2=3$.}
+        \answer{True, $2+2=4$, therefore $1+2=3$.}
+    \end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 5
+%----------------------------------------------------------------------------------------
+
+\begin{question}{Write each of these propositions in the form “$p$ if and only if $q$” in English. (1.1.28)}
+
+\begin{subquestion}{For you to get an A in this course, it is necessary and sufficient that you learn how to solve discrete mathematics problems.}
+    \answer{You get an A in this course if and only if you learn how to solve discrete mathematics problems.}
+\end{subquestion}
+
+
+\begin{subquestion}{If you read the newspaper every day, you will be informed, and conversely.}
+    \answer{You read the newspaper every day if and only if you are informed and conversely.}
+\end{subquestion}
+
+
+\begin{subquestion}{It rains if it is a weekend day, and it is a weekend day if it rains.}
+    \answer{It is a weekend day if and only if it rains.}
+\end{subquestion}
+
+
+\begin{subquestion}{You can see the wizard only if the wizard is not in, and the wizard is not in only if you can see him.}
+    \answer{You can see the wizard if and only if the wizard is not in.}
+\end{subquestion}
+
+\begin{subquestion}{My airplane flight is late exactly when I have to catch a connecting flight.}
+    \answer{My airplane flight is late if and only if I have to catch a connecting flight.}
+\end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 6
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+    \questiontext{Construct a truth table for each of these compound propositions. (1.1.34)}
+
+    \begin{subquestion}{$p \rightarrow\neg p$}
+    \answer{
+        \begin{center}
+            \begin{tabular}{c|c|c}
+            $p$ & $\neg p$ & $p \rightarrow \neg p$ \\ \hline
+            T   & F        & F                      \\
+            F   & T        & T                      \\
+            \end{tabular}
+        \end{center}}
+    \end{subquestion}
+
+    \begin{subquestion}{$p \leftrightarrow\neg p$}
+    \answer{
+        \begin{center}
+            \begin{tabular}{c|c|c}
+                $p$ & $\neg p$ & $p \leftrightarrow\neg p$ \\ \hline
+                T & F & F \\
+                F & T & F \\
+            \end{tabular}
+        \end{center}
+    }  
+    \end{subquestion}
+
+    \begin{subquestion}{$p \oplus(p \vee q)$}
+    \answer{
+    \begin{center}
+        \begin{tabular}{c|c|c|c}
+        $p$ & $q$ & $(p \vee q)$ & $p \oplus (p \vee q)$ \\ \hline
+        T   & T   & T            & F                     \\ 
+        T   & F   & T            & F                     \\ 
+        F   & T   & T            & T                     \\
+        F   & F   & F            & F                     \\
+        \end{tabular}
+    \end{center}}
+    \end{subquestion}
+
+    \begin{subquestion}{$(p \wedge q) \rightarrow (p \vee q)$}
+    \answer{\begin{center}
+    \begin{tabular}{c|c|c|c|c}
+    $p$ & $q$ & $(p \wedge q)$ & $(p \vee q)$ & $(p \wedge q) \rightarrow (p \vee q)$ \\ \hline
+    T & T & T & T & T \\
+    T & F & F & T & T \\
+    F & T & F & T & T \\
+    F & F & F & F & T \\
+    \end{tabular}
+    \end{center}}
+    \end{subquestion}
+
+    \begin{subquestion}{$(q \rightarrow \neg p)\leftrightarrow(p \leftrightarrow q)$}
+    \answer{
+        \begin{center}
+            \begin{tabular}{c|c|c|c|c|c}
+                $p$ & $q$ & $\neg p$ & ($q \rightarrow \neg p$) & ($p \leftrightarrow q$) & $(q \rightarrow \neg p)\leftrightarrow(p \leftrightarrow q)$ \\ \hline
+                T & T & F & F & T & F \\
+                T & F & F & T & F & F \\
+                F & T & T & T & F & F \\
+                F & F & T & T & T & T \\
+            \end{tabular}
+        \end{center}
+    }  
+    \end{subquestion}
+
+    \begin{subquestion}{$(p \leftrightarrow q) \oplus (p \leftrightarrow \neg q)$}
+    \answer{
+        \begin{center}
+            \begin{tabular}{c|c|c|c|c|c}
+                $p$ & $q$ & $\neg q$ & $(p \leftrightarrow q)$ & $p \leftrightarrow \neg q$ & $(p \leftrightarrow q) \oplus (p \leftrightarrow \neg q)$ \\ \hline
+                T & T & F & T & F & T \\
+                T & F & T & F & T & T \\
+                F & T & F & F & T & T \\
+                F & F & T & T & F & T \\
+            \end{tabular}
+        \end{center}
+    }  
+    \end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 7
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+    \questiontext{Construct a truth table for each of these compound propositions.(1.1.36)}
+
+    \begin{subquestion}{$p \oplus p$}
+        \answer{
+        \begin{center}
+            \begin{tabular}{c|c}
+            $p$ & $p \oplus p$ \\ \hline
+            T & F \\
+            F & F \\
+            \end{tabular}    
+        \end{center}}
+    \end{subquestion}
+
+    \begin{subquestion}{$p \oplus \neg p$}
+        \answer{
+        \begin{center}
+        \begin{tabular}{c|c|c}
+        $p$ & $\neg p$ & $p \oplus \neg p$ \\ \hline
+        T & F & T \\
+        F & T & T \\
+        \end{tabular}
+        \end{center}
+
+        }
+    \end{subquestion}
+
+    \begin{subquestion}{$p \oplus \neg q$}
+        \answer{
+            \begin{center}
+                \begin{tabular}{c|c|c|c}
+                    $p$ & $q$ & $\neg q$ & $p \oplus \neg q$ \\ \hline
+                    T & T & F & T \\
+                    T & F & T & F \\
+                    F & T & F & F \\
+                    F & F & T & T \\
+                \end{tabular}
+            \end{center}
+        }
+    \end{subquestion}
+
+    \begin{subquestion}{$\neg p \oplus \neg q$}
+        \answer{
+            \begin{center}
+                \begin{tabular}{c|c|c|c|c}
+                    $p$ & $q$ & $\neg p$ & $\neg q$ & $\neg p \oplus \neg q$ \\ \hline
+                    T&T&F&F&F\\
+                    T&F&F&T&T\\
+                    F&T&T&F&T\\
+                    F&F&T&T&F\\
+                \end{tabular}
+            \end{center}
+        }
+    \end{subquestion}
+
+    \begin{subquestion}{$(p \oplus q) \vee (p \oplus \neg q)$}
+        \answer{
+            \begin{center}
+            \begin{tabular}{c|c|c|c|c|c}
+            $p$&$q$&$\neg q$&$(p \oplus q)$&$(p \oplus \neg q)$&$(p \oplus q) \vee (p \oplus \neg q)$\\ \hline
+            T&T&F&F&T&T\\
+            T&F&T&T&F&T\\
+            F&T&F&T&F&T\\
+            F&F&T&F&T&T\\
+            \end{tabular}
+            \end{center}
+        }
+    \end{subquestion}
+
+    \begin{subquestion}{$(p \oplus q) \wedge (p \oplus \neg q)$}
+        \answer{
+            \begin{center}
+            \begin{tabular}{c|c|c|c|c|c}
+            $p$&$q$&$\neg q$&$(p \oplus q)$&$(p \oplus \neg q)$&$(p \oplus q) \wedge (p \oplus \neg q)$\\ \hline
+            T&T&F&F&T&F\\
+            T&F&T&T&F&F\\
+            F&T&F&T&F&F\\
+            F&F&T&F&T&F\\
+            \end{tabular}
+            \end{center}
+        }
+    \end{subquestion}
+
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 8
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+    \questiontext{Are these system specifications consistent? “Whenever the system software is being upgraded, users cannot access the file system. If users can access the file system, then they can save new files. If users cannot save new files, then the system software is not being upgraded.”(1.2.10)}
+    \answer{First, represent each proposition with a letter. \\
+    $p$: "The system software is being updated" \\
+    $q$: "Users can access the file system" \\
+    $r$: "Users can save new files" \\
+    The system specifications can then be written as $p \rightarrow \neg q$, $q \rightarrow r$, $\neg r \rightarrow \neg p$ \\
+    Writing out the truth table, we can see:
+    \begin{center}
+        \begin{tabular}{cc|c|c|c|c|c|c|c|c}
+            &$p$&$q$&$r$&$\neg p$&$\neg q$&$\neg r$&$p \rightarrow \neg q$&$q \rightarrow r$&$\neg r \rightarrow \neg p$\\ \hline
+            Row 1) &T&T&T&F&F&F&F&T&T\\
+            Row 2) &T&T&F&F&F&T&F&F&F\\
+            Row 3) &T&F&T&F&T&F&T&T&T\\
+            Row 4) &T&F&F&F&T&T&T&T&F\\
+            Row 5) &F&T&T&T&F&F&T&T&T\\
+            Row 6) &F&T&F&T&F&T&T&F&T\\
+            Row 7) &F&F&T&T&T&F&T&T&T\\
+            Row 8) &F&F&F&T&T&T&T&T&T\\
+        \end{tabular}
+    \end{center}
+    The system is consistent, as all specifications are able to be satisfied, as seen on rows 3, 5, and 8.}
+\end{question}
+
+%----------------------------------------------------------------------------------------
+%	QUESTION 9
+%----------------------------------------------------------------------------------------
+
+\begin{question}
+    \questiontext{What Boolean search would you use to look for Web pages about hiking in West Virginia? What if you wanted to find Web pages about hiking in Virginia, but not in West Virginia? (1.2.14)}
+    
+    \begin{subquestion}{}
+        \answer{(HIKING AND WEST AND VIRGINIA) works, but ("WEST VIRGINIA" AND HIKING) may be better}
+    \end{subquestion}
+
+    \begin{subquestion}{}
+        \answer{(VIRGINIA AND HIKING) NOT WEST}
+    \end{subquestion}
+\end{question}
+
+\end{document}
